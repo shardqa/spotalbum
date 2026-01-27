@@ -1,0 +1,51 @@
+[package]
+name = "spotalbum"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "spotalbum"
+path = "src/lib.rs"
+
+[[bin]]
+name = "spotalbum"
+path = "src/main.rs"
+
+[dependencies]
+# HTTP client
+reqwest = { version = "0.11", features = ["json", "cookies"] }
+tokio = { version = "1", features = ["full"] }
+
+# HTML parsing (AOTY scraping)
+scraper = "0.19"
+
+# Spotify API
+rspotify = { version = "0.13", features = ["env-file", "cli"] }
+
+# CLI
+clap = { version = "4", features = ["derive"] }
+
+# Database
+rusqlite = { version = "0.31", features = ["bundled"] }
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# String utilities
+unidecode = "0.3"
+regex = "1"
+
+# Error handling
+anyhow = "1"
+thiserror = "1"
+
+# Logging
+env_logger = "0.11"
+log = "0.4"
+
+# Date/Time
+chrono = { version = "0.4", features = ["serde"] }
+
+# Environment variables
+dotenv = "0.15"
