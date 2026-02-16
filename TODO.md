@@ -21,7 +21,7 @@
 - [x] Testar credenciais (exemplo test_auth funcionou!)
 - [x] Implementar OAuth em `src/spotify.rs`
 - [x] Salvar token em `.spotify_token.json`
-- [ ] Testar `cargo run -- auth`
+- [x] Testar `cargo run -- auth`
 
 ---
 
